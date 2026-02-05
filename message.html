@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Favorite Person</title>
+    <link rel="stylesheet" href="style22.css">
+</head>
+<body>
+    <div class="container">
+    <h1>Hi Saanvi Awasthi! ❤️</h1>
+    <p>I have a few things to tell you...</p>
+
+    <div class="envelope-wrapper">
+        <div class="envelope" onclick="openMessage(0)">
+            <div class="envelope-top"></div>
+            <div class="letter">Letter 1</div>
+        </div>
+
+        <div class="envelope" onclick="openMessage(1)">
+            <div class="envelope-top"></div>
+            <div class="letter">Letter 2</div>
+        </div>
+    </div>
+
+    <img src="photo1.jpeg" id="img1" class="hidden-source">
+    <img src="photo2.jpeg" id="img2" class="hidden-source">
+
+    <div id="messageModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeMessage()">&times;</span>
+            <div class="modal-body">
+                <img id="modalImage" src="" alt="Memory">
+                <div id="popupText"></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="final-question" class="hidden">
+        <h2>Will you be my Valentine?</h2>
+        <div class="btn-group">
+            <button id="yes-btn" onclick="celebrate()">YES!</button>
+            <button id="no-btn" onmouseover="moveButton()">No</button>
+        </div>
+    </div>
+</div>
+    
+    <script src="script2.js"></script>
+</body>
+</html>
